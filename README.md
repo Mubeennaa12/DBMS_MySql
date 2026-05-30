@@ -1,4 +1,4 @@
-#  DBMS Lab 
+#  DBMS experiments
 
 Welcome to the ** DBMS Lab Exercises** repository! This project contains a structured collection of SQL scripts, queries, views, stored procedures, and triggers developed for a college-level **Database Management Systems (DBMS)** lab course. 
 
